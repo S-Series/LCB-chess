@@ -1,0 +1,19 @@
+{
+    "name": "LCBChess.Game",
+    "rootNamespace": "LCBChess.Game",
+    "references": [
+        "LCBChess.Core",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
